@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "version": "0.1.6",
+    "build": "0",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": "First over-the-air release for the Anchor Bracelet (board revision B). No change in behaviour from 0.1.5; it sets up updates from the app.",
+    "url": "https://raw.githubusercontent.com/Speck-Design/Release/main/Anchor/anchor_dfu_v0.1.6.zip",
+    "sizeBytes": 163273,
+    "signatureUrl": null
+  }
+]
