@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.1.7",
+    "build": "0",
+    "releaseDate": "2026-12-11",
+    "releaseNotes": "The bracelet now stays on when it restarts at the end of an update, so an update no longer needs a button press to finish. Updating to this version from 0.1.6 or older still needs one press of the bracelet's button after the upload.",
+    "url": "https://raw.githubusercontent.com/Speck-Design/Release/main/Anchor/anchor_dfu_v0.1.7.zip",
+    "sizeBytes": 163417,
+    "signatureUrl": null
+  },
+  {
     "version": "0.1.6",
     "build": "0",
     "releaseDate": "2026-12-11",
