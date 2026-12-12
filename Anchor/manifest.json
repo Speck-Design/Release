@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.1.8",
+    "build": "0",
+    "releaseDate": "2026-12-12",
+    "releaseNotes": "Charging is gentler on the battery: the charge current is lowered from 60 mA to 50 mA to suit the bracelet's 55 mAh cell. A full charge takes a few minutes longer. No other change.",
+    "url": "https://raw.githubusercontent.com/Speck-Design/Release/main/Anchor/anchor_dfu_v0.1.8.zip",
+    "sizeBytes": 163417,
+    "signatureUrl": null
+  },
+  {
     "version": "0.1.7",
     "build": "0",
     "releaseDate": "2026-12-11",
