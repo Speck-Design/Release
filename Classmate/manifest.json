@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.4.1",
+    "build": "0",
+    "releaseDate": "2026-12-16",
+    "releaseNotes": "Test release: same as 0.4.0, checks updating over Bluetooth.",
+    "url": "https://raw.githubusercontent.com/Speck-Design/Release/main/Classmate/classmate_dfu_v0.4.1.zip",
+    "sizeBytes": 179768,
+    "signatureUrl": null
+  }
+]
